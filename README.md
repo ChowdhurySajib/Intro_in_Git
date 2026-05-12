@@ -1,2 +1,3 @@
 # Intro_in_Git
-This is my first Git repository 
+I am Sajib Chowdhury 
+
